@@ -4,6 +4,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.webkit.ValueCallback;
 
+import androidx.activity.EdgeToEdge;
 import androidx.webkit.WebViewCompat;
 import androidx.webkit.WebViewFeature;
 
@@ -24,6 +25,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
 
         this.bridge.registerPluginInstance(CapacitorTwilioVoicePlugin.getInstance());
 
