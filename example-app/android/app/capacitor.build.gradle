@@ -12,7 +12,6 @@ dependencies {
     implementation project(':capacitor-push-notifications')
     implementation project(':capgo-capacitor-twilio-voice')
     implementation project(':capacitor-splash-screen')
-    implementation project(':capgo-capacitor-native-audio')
 
 }
 

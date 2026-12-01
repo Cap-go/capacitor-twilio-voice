@@ -16,5 +16,3 @@ project(':capgo-capacitor-twilio-voice').projectDir = new File('../node_modules/
 include ':capacitor-splash-screen'
 project(':capacitor-splash-screen').projectDir = new File('../node_modules/.bun/@capacitor+splash-screen@9.0.2+2e013bd82127cb03/node_modules/@capacitor/splash-screen/android')
 
-include ':capgo-capacitor-native-audio'
-project(':capgo-capacitor-native-audio').projectDir = new File('../node_modules/.bun/@capgo+capacitor-native-audio@8.6.1+2e013bd82127cb03/node_modules/@capgo/capacitor-native-audio/android')
