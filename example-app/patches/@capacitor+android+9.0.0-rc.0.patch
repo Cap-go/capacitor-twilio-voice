@@ -1,5 +1,5 @@
 diff --git a/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/PluginHandle.java b/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/PluginHandle.java
-index bfdd922..7c064d6 100644
+index f3df206..f6d0d99 100644
 --- a/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/PluginHandle.java
 +++ b/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/PluginHandle.java
 @@ -1,6 +1,8 @@
@@ -11,7 +11,7 @@ index bfdd922..7c064d6 100644
  import java.lang.reflect.InvocationTargetException;
  import java.lang.reflect.Method;
  import java.util.Collection;
-@@ -96,6 +98,31 @@ public class PluginHandle {
+@@ -75,6 +77,31 @@ public class PluginHandle {
      }
  
      public Plugin load() throws PluginLoadException {
