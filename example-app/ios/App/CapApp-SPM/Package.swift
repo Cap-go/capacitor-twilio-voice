@@ -15,7 +15,6 @@ let package = Package(
         .package(name: "CapacitorLocalNotifications", path: "../../../node_modules/.bun/@capacitor+local-notifications@9.0.0+2e013bd82127cb03/node_modules/@capacitor/local-notifications"),
         .package(name: "CapacitorPushNotifications", path: "../../../node_modules/.bun/@capacitor+push-notifications@9.0.2+2e013bd82127cb03/node_modules/@capacitor/push-notifications"),
         .package(name: "CapgoCapacitorTwilioVoice", path: "../../../node_modules/.bun/@capgo+capacitor-twilio-voice@file+..+69d9b419283e5e62/node_modules/@capgo/capacitor-twilio-voice"),
-        .package(name: "CapgoCapacitorUpdater", path: "../../../node_modules/.bun/@capgo+capacitor-updater@8.54.2+2e013bd82127cb03/node_modules/@capgo/capacitor-updater"),
         .package(name: "CapacitorSplashScreen", path: "../../../node_modules/.bun/@capacitor+splash-screen@9.0.2+2e013bd82127cb03/node_modules/@capacitor/splash-screen"),
         .package(name: "CapgoCapacitorNativeAudio", path: "../../../node_modules/.bun/@capgo+capacitor-native-audio@8.6.1+2e013bd82127cb03/node_modules/@capgo/capacitor-native-audio")
     ],
@@ -27,7 +26,6 @@ let package = Package(
                 .product(name: "CapacitorLocalNotifications", package: "CapacitorLocalNotifications"),
                 .product(name: "CapacitorPushNotifications", package: "CapacitorPushNotifications"),
                 .product(name: "CapgoCapacitorTwilioVoice", package: "CapgoCapacitorTwilioVoice"),
-                .product(name: "CapgoCapacitorUpdater", package: "CapgoCapacitorUpdater"),
                 .product(name: "CapacitorSplashScreen", package: "CapacitorSplashScreen"),
                 .product(name: "CapgoCapacitorNativeAudio", package: "CapgoCapacitorNativeAudio")
             ]

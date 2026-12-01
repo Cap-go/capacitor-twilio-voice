@@ -12,8 +12,6 @@ project(':capacitor-push-notifications').projectDir = new File('../node_modules/
 include ':capgo-capacitor-twilio-voice'
 project(':capgo-capacitor-twilio-voice').projectDir = new File('../node_modules/.bun/@capgo+capacitor-twilio-voice@file+..+69d9b419283e5e62/node_modules/@capgo/capacitor-twilio-voice/android')
 
-include ':capgo-capacitor-updater'
-project(':capgo-capacitor-updater').projectDir = new File('../node_modules/.bun/@capgo+capacitor-updater@8.54.2+2e013bd82127cb03/node_modules/@capgo/capacitor-updater/android')
 
 include ':capacitor-splash-screen'
 project(':capacitor-splash-screen').projectDir = new File('../node_modules/.bun/@capacitor+splash-screen@9.0.2+2e013bd82127cb03/node_modules/@capacitor/splash-screen/android')
