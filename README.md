@@ -602,6 +602,21 @@ Common error scenarios:
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-twilio-video`](https://github.com/Cap-go/capacitor-twilio-video) ([docs](https://capgo.app/docs/plugins/twilio-video/)) — Need more than Twilio real-time audio calling (`login`, `logout`, mute, speaker, call status)? `@capgo/capacitor-twilio-video` includes this plus Twilio Video rooms, native video call surface, and camera controls.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-incoming-call-kit`](https://github.com/Cap-go/capacitor-incoming-call-kit) ([docs](https://capgo.app/docs/plugins/incoming-call-kit/)) — Pair `capacitor-twilio-voice` with `capacitor-incoming-call-kit` for native CallKit / Android full-screen incoming call notifications.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`login(...)`](#login)
