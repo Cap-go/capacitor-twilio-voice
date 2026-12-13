@@ -612,7 +612,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 ### Complementary Capgo plugins
 
 - [`@capgo/capacitor-incoming-call-kit`](https://github.com/Cap-go/capacitor-incoming-call-kit) ([docs](https://capgo.app/docs/plugins/incoming-call-kit/)) — Pair `capacitor-twilio-voice` with `capacitor-incoming-call-kit` for native CallKit / Android full-screen incoming call notifications.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
